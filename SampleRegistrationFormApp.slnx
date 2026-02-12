@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SampleRegistrationFormApp/SampleRegistrationFormApp.csproj" />
+  <Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="daf25432-733a-4fe4-82eb-cd7f8a1ee3cb" />
+</Solution>
